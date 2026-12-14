@@ -16,4 +16,5 @@ The datasets are hosted externally due to GitHub's file size limitations.
 
 ## Official Data Source
 
-[NHTSA — Fatality Analysis Reporting System](https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars)
+- [NHTSA — Fatality Analysis Reporting System](https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars)
+- [FARS 2024 National Dataset — Download](https://www.nhtsa.gov/file-downloads?p=nhtsa%2Fdownloads%2FFARS%2F2024%2FNational%2F)
